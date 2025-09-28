@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Influencer Profile</title>
+  <link rel="stylesheet" href="two.css">
+  
+</head>
+<body>
+  <div class="profile-container">
+    <div class="profile-header">
+      <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
+      <div class="profile-info">
+        <h1 id="name">John Doe</h1>
+        <p id="username">@johndoe</p>
+        <div class="stats">
+          <span><strong id="followers">10k</strong> Followers</span>
+          <span><strong id="following">500</strong> Following</span>
+          <span><strong id="posts">120</strong> Posts</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="analytics">
+      <h2>Engagement & Analytics</h2>
+      <p>Avg Likes: <span id="avgLikes">500</span></p>
+      <p>Avg Comments: <span id="avgComments">50</span></p>
+      <p>Engagement Rate: <span id="engagement">5%</span></p>
+    </div>
+
+    <div class="posts">
+      <h2>Recent Posts</h2>
+      <div id="postsContainer" class="post-grid">
+        <!-- JS will inject posts here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
